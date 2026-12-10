@@ -1,0 +1,679 @@
+@prefix : <http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18/> .
+
+<http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#has_ongoing_class
+:has_ongoing_class rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   owl:inverseOf :is_scheduled_to ;
+                   rdfs:domain :schedule ;
+                   rdfs:range :class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#is_occupied_by
+:is_occupied_by rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                owl:inverseOf :takes_place_in ;
+                rdfs:domain :room ;
+                rdfs:range :class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#is_scheduled_to
+:is_scheduled_to rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdf:type owl:FunctionalProperty ;
+                 rdfs:domain :class ;
+                 rdfs:range :schedule .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#is_studied_by
+:is_studied_by rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               owl:inverseOf :studies ;
+               rdfs:domain :class ;
+               rdfs:range :student .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#is_taught_by
+:is_taught_by rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              owl:inverseOf :teaches ;
+              rdf:type owl:FunctionalProperty ;
+              rdfs:domain :class ;
+              rdfs:range :lecturer .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#requires
+:requires rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          rdfs:domain :class ;
+          rdfs:range :class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#studies
+:studies rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty ;
+         rdfs:domain :student ;
+         rdfs:range :class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#takes_place_in
+:takes_place_in rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdf:type owl:FunctionalProperty ;
+                rdfs:domain :class ;
+                rdfs:range :room .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#teaches
+:teaches rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty ;
+         rdfs:domain :lecturer ;
+         rdfs:range :class .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#classCapacity
+:classCapacity rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#classCredit
+:classCredit rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#classID
+:classID rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#className
+:className rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#lecturerMaxCredit
+:lecturerMaxCredit rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#lecturerNIDN
+:lecturerNIDN rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#lecturerName
+:lecturerName rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#roomCapacity
+:roomCapacity rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#roomID
+:roomID rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#scheduleDay
+:scheduleDay rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#scheduleEndTime
+:scheduleEndTime rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#scheduleID
+:scheduleID rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#scheduleStartTime
+:scheduleStartTime rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#studentNRP
+:studentNRP rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#studentName
+:studentName rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#class
+:class rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#lecturer
+:lecturer rdf:type owl:Class ;
+          rdfs:subClassOf :people ;
+          owl:disjointWith :student .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#people
+:people rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#room
+:room rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#schedule
+:schedule rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#student
+:student rdf:type owl:Class ;
+         rdfs:subClassOf :people .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#Alin-A
+:Alin-A rdf:type owl:NamedIndividual ,
+                 :class ;
+        :is_scheduled_to :SCHD006 ;
+        :is_taught_by :LECT001 ;
+        :takes_place_in :TC101 ;
+        :classCapacity 45 ;
+        :classCredit 3 ;
+        :classID "IF131" ;
+        :className "Alin-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#Alin-B
+:Alin-B rdf:type owl:NamedIndividual ,
+                 :class ;
+        :is_scheduled_to :SCHD003 ;
+        :is_taught_by :LECT005 ;
+        :takes_place_in :TC102 ;
+        :classCapacity 45 ;
+        :classCredit 3 ;
+        :classID "IF132" ;
+        :className "Alin-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#DasProg-A
+:DasProg-A rdf:type owl:NamedIndividual ,
+                    :class ;
+           :is_scheduled_to :SCHD005 ;
+           :is_taught_by :LECT005 ;
+           :takes_place_in :TC101 ;
+           :classCapacity 45 ;
+           :classCredit 4 ;
+           :classID "IF111" ;
+           :className "DasProg-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#DasProg-B
+:DasProg-B rdf:type owl:NamedIndividual ,
+                    :class ;
+           :is_scheduled_to :SCHD005 ;
+           :is_taught_by :LECT003 ;
+           :takes_place_in :TC102 ;
+           :classCapacity 45 ;
+           :classCredit 4 ;
+           :classID "IF112" ;
+           :className "DasProg-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#KomNum-A
+:KomNum-A rdf:type owl:NamedIndividual ,
+                   :class ;
+          :is_scheduled_to :SCHD004 ;
+          :is_taught_by :LECT005 ;
+          :takes_place_in :TC101 ;
+          :classCapacity 45 ;
+          :classCredit 3 ;
+          :classID "IF241" ;
+          :className "KomNum-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#KomNum-B
+:KomNum-B rdf:type owl:NamedIndividual ,
+                   :class ;
+          :is_scheduled_to :SCHD010 ;
+          :is_taught_by :LECT005 ;
+          :takes_place_in :TC102 ;
+          :classCapacity 45 ;
+          :classCredit 3 ;
+          :classID "IF242" ;
+          :className "KomNum-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#LECT001
+:LECT001 rdf:type owl:NamedIndividual ,
+                  :lecturer ;
+         :lecturerMaxCredit 15 ;
+         :lecturerNIDN "LECT001" ;
+         :lecturerName "Mrs-Aurelia" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#LECT002
+:LECT002 rdf:type owl:NamedIndividual ,
+                  :lecturer ;
+         :lecturerMaxCredit 15 ;
+         :lecturerNIDN "LECT002" ;
+         :lecturerName "Mr-Budi" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#LECT003
+:LECT003 rdf:type owl:NamedIndividual ,
+                  :lecturer ;
+         :lecturerMaxCredit 15 ;
+         :lecturerNIDN "LECT003" ;
+         :lecturerName "Mrs-Chandra" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#LECT004
+:LECT004 rdf:type owl:NamedIndividual ,
+                  :lecturer ;
+         :lecturerMaxCredit 15 ;
+         :lecturerNIDN "LECT004" ;
+         :lecturerName "Mr-Damion" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#LECT005
+:LECT005 rdf:type owl:NamedIndividual ,
+                  :lecturer ;
+         :lecturerMaxCredit 15 ;
+         :lecturerNIDN "LECT005" ;
+         :lecturerName "Ms-Eugene" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#Orkom-A
+:Orkom-A rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD003 ;
+         :is_taught_by :LECT003 ;
+         :takes_place_in :TC101 ;
+         :classCapacity 45 ;
+         :classCredit 3 ;
+         :classID "IF231" ;
+         :className "OrKom-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#Orkom-B
+:Orkom-B rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD004 ;
+         :is_taught_by :LECT004 ;
+         :takes_place_in :TC102 ;
+         :classCapacity 45 ;
+         :classCredit 3 ;
+         :classID "IF232" ;
+         :className "Orkom-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#PTEIC-A
+:PTEIC-A rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD002 ;
+         :is_taught_by :LECT003 ;
+         :takes_place_in :TC101 ;
+         :classCapacity 50 ;
+         :classCredit 2 ;
+         :classID "IF251" ;
+         :className "PTEIC-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#PTEIC-B
+:PTEIC-B rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD002 ;
+         :is_taught_by :LECT004 ;
+         :takes_place_in :TC102 ;
+         :classCapacity 50 ;
+         :classCredit 2 ;
+         :classID "IF252" ;
+         :className "PTEIC-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SBD-A
+:SBD-A rdf:type owl:NamedIndividual ,
+                :class ;
+       :is_scheduled_to :SCHD001 ;
+       :is_taught_by :LECT001 ;
+       :takes_place_in :TC101 ;
+       :classCapacity 50 ;
+       :classCredit 4 ;
+       :classID "IF141" ;
+       :className "SBD-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SBD-B
+:SBD-B rdf:type owl:NamedIndividual ,
+                :class ;
+       :is_scheduled_to :SCHD001 ;
+       :is_taught_by :LECT002 ;
+       :takes_place_in :TC102 ;
+       :classCapacity 50 ;
+       :classCredit 4 ;
+       :classID "IF142" ;
+       :className "SBD-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD001
+:SCHD001 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Monday" ;
+         :scheduleEndTime "9:00" ;
+         :scheduleID "SCHD001" ;
+         :scheduleStartTime "7:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD002
+:SCHD002 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Monday" ;
+         :scheduleEndTime "12:00" ;
+         :scheduleID "SCHD002" ;
+         :scheduleStartTime "10:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD003
+:SCHD003 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Tuesday" ;
+         :scheduleEndTime "9:00" ;
+         :scheduleID "SCHD003" ;
+         :scheduleStartTime "7:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD004
+:SCHD004 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Tuesday" ;
+         :scheduleEndTime "9:00" ;
+         :scheduleID "SCHD004" ;
+         :scheduleStartTime "7:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD005
+:SCHD005 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Wednesday" ;
+         :scheduleEndTime "9:00" ;
+         :scheduleID "SCHD005" ;
+         :scheduleStartTime "7:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD006
+:SCHD006 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Wednesday" ;
+         :scheduleEndTime "12:00" ;
+         :scheduleID "SCHD006" ;
+         :scheduleStartTime "10:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD007
+:SCHD007 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Thursday" ;
+         :scheduleEndTime "9:00" ;
+         :scheduleID "SCHD007" ;
+         :scheduleStartTime "7:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD008
+:SCHD008 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Thursday" ;
+         :scheduleEndTime "12:00" ;
+         :scheduleID "SCHD008" ;
+         :scheduleStartTime "10:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD009
+:SCHD009 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Friday" ;
+         :scheduleEndTime "9:00" ;
+         :scheduleID "SCHD009" ;
+         :scheduleStartTime "7:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SCHD010
+:SCHD010 rdf:type owl:NamedIndividual ,
+                  :schedule ;
+         :scheduleDay "Friday" ;
+         :scheduleEndTime "12:00" ;
+         :scheduleID "SCHD010" ;
+         :scheduleStartTime "10:00" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD001
+:STUD001 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD001" ;
+         :studentName "Fajar" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD002
+:STUD002 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD002" ;
+         :studentName "Geri" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD003
+:STUD003 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "Indra" ,
+                     "STUD003" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD004
+:STUD004 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD004" ;
+         :studentName "Joshua" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD005
+:STUD005 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD005" ;
+         :studentName "Kartika" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD006
+:STUD006 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD006" ;
+         :studentName "Layla" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD007
+:STUD007 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD007" ;
+         :studentName "Mimi" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD008
+:STUD008 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD008" ;
+         :studentName "Nuril" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD009
+:STUD009 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD009" ;
+         :studentName "Oswald" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#STUD010
+:STUD010 rdf:type owl:NamedIndividual ,
+                  :student ;
+         :studentNRP "STUD010" ;
+         :studentName "Patrick" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SisDig-A
+:SisDig-A rdf:type owl:NamedIndividual ,
+                   :class ;
+          :is_scheduled_to :SCHD007 ;
+          :is_taught_by :LECT001 ;
+          :takes_place_in :TC101 ;
+          :classCapacity 30 ;
+          :classCredit 3 ;
+          :classID "IF121" ;
+          :className "SisDig-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SisDig-B
+:SisDig-B rdf:type owl:NamedIndividual ,
+                   :class ;
+          :is_scheduled_to :SCHD008 ;
+          :is_taught_by :LECT002 ;
+          :takes_place_in :TC101 ;
+          :classCapacity 30 ;
+          :classCredit 3 ;
+          :classID "IF122" ;
+          :className "SisDig-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SisDig-C
+:SisDig-C rdf:type owl:NamedIndividual ,
+                   :class ;
+          :is_scheduled_to :SCHD009 ;
+          :is_taught_by :LECT003 ;
+          :takes_place_in :TC101 ;
+          :classCapacity 30 ;
+          :classCredit 3 ;
+          :classID "IF123" ;
+          :className "SisDig-C" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SisOp-A
+:SisOp-A rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD009 ;
+         :is_taught_by :LECT004 ;
+         :takes_place_in :TC102 ;
+         :classCapacity 30 ;
+         :classCredit 4 ;
+         :classID "IF221" ;
+         :className "SisOp-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SisOp-B
+:SisOp-B rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD009 ;
+         :is_taught_by :LECT001 ;
+         :takes_place_in :TC103 ;
+         :classCapacity 30 ;
+         :classCredit 4 ;
+         :classID "IF222" ;
+         :className "SisOp-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#SisOp-C
+:SisOp-C rdf:type owl:NamedIndividual ,
+                  :class ;
+         :is_scheduled_to :SCHD009 ;
+         :is_taught_by :LECT002 ;
+         :takes_place_in :TC104 ;
+         :classCapacity 30 ;
+         :classCredit 4 ;
+         :classID "IF223" ;
+         :className "SisOp-C" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#StrukDat-A
+:StrukDat-A rdf:type owl:NamedIndividual ,
+                     :class ;
+            :is_scheduled_to :SCHD010 ;
+            :is_taught_by :LECT004 ;
+            :takes_place_in :TC101 ;
+            :classCapacity 45 ;
+            :classCredit 4 ;
+            :classID "IF211" ;
+            :className "StrukDat-A" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#StrukDat-B
+:StrukDat-B rdf:type owl:NamedIndividual ,
+                     :class ;
+            :is_scheduled_to :SCHD006 ;
+            :is_taught_by :LECT002 ;
+            :takes_place_in :TC102 ;
+            :classCapacity 45 ;
+            :classCredit 4 ;
+            :classID "IF212" ;
+            :className "StrukDat-B" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#TC101
+:TC101 rdf:type owl:NamedIndividual ,
+                :room ;
+       :roomCapacity 50 ;
+       :roomID "TC101" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#TC102
+:TC102 rdf:type owl:NamedIndividual ,
+                :room ;
+       :roomCapacity 50 ;
+       :roomID "TC102" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#TC103
+:TC103 rdf:type owl:NamedIndividual ,
+                :room ;
+       :roomCapacity 30 ;
+       :roomID "TC103" .
+
+
+###  http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18#TC104
+:TC104 rdf:type owl:NamedIndividual ,
+                :room ;
+       :roomCapacity 30 ;
+       :roomID "TC104" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :class
+                :people
+                :room
+                :schedule
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

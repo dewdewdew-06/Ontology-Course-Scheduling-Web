@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Scheduling Ontology Validator</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --ok-bg: #dcfce7;
+      --ok-text: #166534;
+      --err-bg: #fee2e2;
+      --err-text: #991b1b;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    .header-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: #e2e8f0;
+    }
+
+    .layout {
+      max-width: 1400px;
+      margin: 1.5rem auto;
+      padding: 0 1.5rem 2rem;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .card h2 {
+      margin: 0 0 0.85rem;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+      margin-top: 0.75rem;
+    }
+    label:first-of-type { margin-top: 0; }
+    select {
+      width: 100%;
+      padding: 0.5rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.9rem;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.55rem 0.95rem;
+    }
+    .btn-primary {
+      width: 100%;
+      margin-top: 1rem;
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary {
+      background: #334155;
+      color: #ffffff;
+    }
+    .btn-secondary:hover { background: #475569; }
+
+    .hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+    @media (max-width: 720px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+    }
+    .kpi-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+    .kpi-val { font-size: 1.6rem; font-weight: 700; margin-top: 0.2rem; }
+    .kpi.ok { border-left: 4px solid #16a34a; }
+    .kpi.err { border-left: 4px solid #dc2626; background: #fef2f2; }
+
+    .alert-box {
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+    }
+    .alert-ok { background: var(--ok-bg); color: var(--ok-text); border: 1px solid #86efac; }
+    .alert-err { background: var(--err-bg); color: var(--err-text); border: 1px solid #fca5a5; }
+    .alert-box ul { margin: 0.4rem 0 0; padding-left: 1.25rem; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: var(--text);
+    }
+    tr.row-conflict { background: #fef2f2; }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .badge-err { background: var(--err-bg); color: var(--err-text); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Course Scheduling Ontology Validator</h1>
+    <div class="header-actions">
+      <span id="reasoner-pill" class="pill">Loading ontology...</span>
+      <button id="reset-btn" class="btn-secondary">Reset to Original File</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside>
+      <section class="card">
+        <h2>Test Schedule Change</h2>
+        <form id="edit-form">
+          <label for="select-class">Class</label>
+          <select id="select-class"></select>
+
+          <label for="select-room">Room</label>
+          <select id="select-room"></select>
+
+          <label for="select-schedule">Schedule Slot</label>
+          <select id="select-schedule"></select>
+
+          <label for="select-lecturer">Lecturer</label>
+          <select id="select-lecturer"></select>
+
+          <button type="submit" class="btn-primary">Apply &amp; Run SPARQL Checks</button>
+        </form>
+        <p class="hint">
+          Edits only update the in-memory RDF store so you can safely test conflicts during a demo (e.g., move <strong>DasProg-B</strong> to <strong>TC101</strong> to trigger a Room Clash).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Filter Timetable</h2>
+        <label for="filter-day">Day</label>
+        <select id="filter-day">
+          <option value="">All Days</option>
+        </select>
+
+        <label for="filter-lecturer">Lecturer</label>
+        <select id="filter-lecturer">
+          <option value="">All Lecturers</option>
+        </select>
+      </section>
+    </aside>
+
+    <section>
+      <div class="kpi-grid">
+        <div id="kpi-room" class="kpi ok">
+          <div class="kpi-label">Room Clashes</div>
+          <div class="kpi-val">0</div>
+        </div>
+        <div id="kpi-lect" class="kpi ok">
+          <div class="kpi-label">Lecturer Clashes</div>
+          <div class="kpi-val">0</div>
+        </div>
+        <div id="kpi-cap" class="kpi ok">
+          <div class="kpi-label">Overcapacity</div>
+          <div class="kpi-val">0</div>
+        </div>
+        <div id="kpi-load" class="kpi ok">
+          <div class="kpi-label">Credit Overloads</div>
+          <div class="kpi-val">0</div>
+        </div>
+      </div>
+
+      <div id="conflict-banner" class="alert-box alert-ok">Loading constraint checks...</div>
+
+      <div class="card">
+        <h2>Lecturer Credit Load</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>NIDN</th>
+              <th>Lecturer</th>
+              <th>Classes</th>
+              <th>Total Credits</th>
+              <th>Max Credits</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="lecturer-body"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Class Schedule (<span id="class-count">0</span>)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Day &amp; Time</th>
+              <th>Room (Cap)</th>
+              <th>Lecturer</th>
+              <th>Students / Credits</th>
+            </tr>
+          </thead>
+          <tbody id="schedule-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let currentData = null;
+
+    async function fetchDashboard() {
+      const res = await fetch("/api/dashboard");
+      currentData = await res.json();
+      populateControls(currentData);
+      renderDashboard(currentData);
+    }
+
+    function populateControls(data) {
+      const classSel = document.getElementById("select-class");
+      const prevClass = classSel.value;
+
+      classSel.innerHTML = data.schedule
+        .map(c => `<option value="${c.id}">${c.className} (${c.classID})</option>`)
+        .join("");
+      if (prevClass) classSel.value = prevClass;
+
+      document.getElementById("select-room").innerHTML = data.options.rooms
+        .map(r => `<option value="${r.id}">${r.roomID} (Cap: ${r.capacity})</option>`)
+        .join("");
+
+      document.getElementById("select-schedule").innerHTML = data.options.schedules
+        .map(s => `<option value="${s.id}">${s.schdID} — ${s.day} ${s.start}-${s.end}</option>`)
+        .join("");
+
+      document.getElementById("select-lecturer").innerHTML = data.options.lecturers
+        .map(l => `<option value="${l.id}">${l.lectName} (${l.lectID})</option>`)
+        .join("");
+
+      const dayFilter = document.getElementById("filter-day");
+      if (dayFilter.options.length === 1) {
+        const days = [...new Set(data.options.schedules.map(s => s.day))];
+        days.forEach(d => dayFilter.insertAdjacentHTML("beforeend", `<option value="${d}">${d}</option>`));
+      }
+      const lectFilter = document.getElementById("filter-lecturer");
+      if (lectFilter.options.length === 1) {
+        data.options.lecturers.forEach(l =>
+          lectFilter.insertAdjacentHTML("beforeend", `<option value="${l.lectName}">${l.lectName}</option>`)
+        );
+      }
+
+      syncFormToSelectedClass();
+    }
+
+    function syncFormToSelectedClass() {
+      const classId = document.getElementById("select-class").value;
+      const cls = currentData.schedule.find(c => c.id === classId);
+      if (!cls) return;
+      document.getElementById("select-room").value = cls.roomEntity;
+      document.getElementById("select-schedule").value = cls.scheduleEntity;
+      document.getElementById("select-lecturer").value = cls.lecturerEntity;
+    }
+
+    function setKpi(id, count) {
+      const el = document.getElementById(id);
+      el.querySelector(".kpi-val").textContent = count;
+      el.className = count === 0 ? "kpi ok" : "kpi err";
+    }
+
+    function renderDashboard(data) {
+      document.getElementById("reasoner-pill").textContent = data.reasonerStatus;
+
+      const { roomClashes, lecturerClashes, overcapacity, lecturerOverloads } = data.conflicts;
+      setKpi("kpi-room", roomClashes.length);
+      setKpi("kpi-lect", lecturerClashes.length);
+      setKpi("kpi-cap", overcapacity.length);
+      setKpi("kpi-load", lecturerOverloads.length);
+
+      const flaggedClasses = new Set();
+      const messages = [];
+
+      roomClashes.forEach(c => {
+        flaggedClasses.add(c.class1);
+        flaggedClasses.add(c.class2);
+        messages.push(`<strong>Room Clash:</strong> ${c.class1} and ${c.class2} are both assigned to ${c.roomID} on ${c.day} (${c.start}).`);
+      });
+      lecturerClashes.forEach(c => {
+        flaggedClasses.add(c.class1);
+        flaggedClasses.add(c.class2);
+        messages.push(`<strong>Lecturer Clash:</strong> ${c.lectName} is booked for both ${c.class1} and ${c.class2} on ${c.day} (${c.start}).`);
+      });
+      overcapacity.forEach(c => {
+        flaggedClasses.add(c.className);
+        messages.push(`<strong>Overcapacity:</strong> ${c.className} (${c.classCapacity} students) exceeds ${c.roomID} capacity (${c.roomCapacity}).`);
+      });
+      lecturerOverloads.forEach(l => {
+        messages.push(`<strong>Credit Overload:</strong> ${l.lectName} (${l.lectID}) has ${l.totalCredits} credits, exceeding max ${l.maxCredit}.`);
+      });
+
+      const banner = document.getElementById("conflict-banner");
+      if (messages.length === 0) {
+        banner.className = "alert-box alert-ok";
+        banner.innerHTML = "<strong>All constraints satisfied:</strong> 0 room clashes, 0 lecturer clashes, 0 capacity issues, and all lecturers within credit limits.";
+      } else {
+        banner.className = "alert-box alert-err";
+        banner.innerHTML = `<strong>${messages.length} Constraint Violation(s) Detected:</strong><ul>${messages.map(m => `<li>${m}</li>`).join("")}</ul>`;
+      }
+
+      document.getElementById("lecturer-body").innerHTML = data.lecturerLoad.map(l => `
+        <tr class="${l.overloaded ? "row-conflict" : ""}">
+          <td>${l.lectID}</td>
+          <td>${l.lectName}</td>
+          <td>${l.classesTaught}</td>
+          <td>${l.totalCredits}</td>
+          <td>${l.maxCredit}</td>
+          <td><span class="badge ${l.overloaded ? "badge-err" : "badge-ok"}">${l.overloaded ? "OVERLOAD" : "OK"}</span></td>
+        </tr>
+      `).join("");
+
+      const selectedDay = document.getElementById("filter-day").value;
+      const selectedLect = document.getElementById("filter-lecturer").value;
+
+      const filtered = data.schedule.filter(c =>
+        (!selectedDay || c.day === selectedDay) &&
+        (!selectedLect || c.lecturerName === selectedLect)
+      );
+
+      document.getElementById("class-count").textContent = filtered.length;
+      document.getElementById("schedule-body").innerHTML = filtered.map(c => `
+        <tr class="${flaggedClasses.has(c.className) ? "row-conflict" : ""}">
+          <td><strong>${c.className}</strong> <span style="color:#64748b">(${c.classID})</span></td>
+          <td>${c.day} ${c.start}–${c.end} <span style="color:#64748b">(${c.scheduleID})</span></td>
+          <td>${c.roomID} <span style="color:#64748b">(cap ${c.roomCapacity})</span></td>
+          <td>${c.lecturerName}</td>
+          <td>${c.classCapacity} students · ${c.classCredit} SKS</td>
+        </tr>
+      `).join("");
+    }
+
+    document.getElementById("select-class").addEventListener("change", syncFormToSelectedClass);
+    document.getElementById("filter-day").addEventListener("change", () => renderDashboard(currentData));
+    document.getElementById("filter-lecturer").addEventListener("change", () => renderDashboard(currentData));
+
+    document.getElementById("edit-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const res = await fetch("/api/update-class", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          classId: document.getElementById("select-class").value,
+          roomId: document.getElementById("select-room").value,
+          scheduleId: document.getElementById("select-schedule").value,
+          lecturerId: document.getElementById("select-lecturer").value,
+        }),
+      });
+      currentData = await res.json();
+      renderDashboard(currentData);
+    });
+
+    document.getElementById("reset-btn").addEventListener("click", async () => {
+      const res = await fetch("/api/reset", { method: "POST" });
+      currentData = await res.json();
+      populateControls(currentData);
+      renderDashboard(currentData);
+    });
+
+    fetchDashboard();
+  </script>
+</body>
+</html>

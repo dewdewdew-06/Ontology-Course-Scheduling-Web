@@ -1,0 +1,1775 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18">
+    <Prefix name="" IRI="http://www.semanticweb.org/krisna/ontologies/2026/11/untitled-ontology-18/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#class"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#lecturer"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#people"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#room"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#schedule"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#student"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_ongoing_class"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_occupied_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_studied_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_taught_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requires"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#studies"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#takes_place_in"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#teaches"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#classCapacity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#classCredit"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#classID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#className"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lecturerMaxCredit"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lecturerNIDN"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#lecturerName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roomCapacity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roomID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#scheduleDay"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#scheduleEndTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#scheduleID"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#scheduleStartTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#studentNRP"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#studentName"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Alin-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Alin-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DasProg-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DasProg-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KomNum-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#KomNum-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LECT001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LECT002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LECT003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LECT004"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LECT005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Orkom-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Orkom-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PTEIC-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PTEIC-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SBD-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SBD-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD004"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD006"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD007"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD008"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD009"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SCHD010"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD003"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD004"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD005"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD006"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD007"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD008"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD009"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#STUD010"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisDig-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisDig-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisDig-C"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisOp-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisOp-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisOp-C"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StrukDat-A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#StrukDat-B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TC101"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TC102"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TC103"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TC104"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#lecturer"/>
+        <Class IRI="#people"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#student"/>
+        <Class IRI="#people"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#class"/>
+        <Class IRI="#people"/>
+        <Class IRI="#room"/>
+        <Class IRI="#schedule"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#lecturer"/>
+        <Class IRI="#student"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#Alin-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#Alin-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#lecturer"/>
+        <NamedIndividual IRI="#LECT001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#lecturer"/>
+        <NamedIndividual IRI="#LECT002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#lecturer"/>
+        <NamedIndividual IRI="#LECT003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#lecturer"/>
+        <NamedIndividual IRI="#LECT004"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#lecturer"/>
+        <NamedIndividual IRI="#LECT005"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SBD-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SBD-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD004"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD005"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD006"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD007"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD008"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD009"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#schedule"/>
+        <NamedIndividual IRI="#SCHD010"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD003"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD004"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD005"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD006"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD007"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD008"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD009"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#student"/>
+        <NamedIndividual IRI="#STUD010"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#class"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#room"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#room"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#room"/>
+        <NamedIndividual IRI="#TC103"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#room"/>
+        <NamedIndividual IRI="#TC104"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <NamedIndividual IRI="#SCHD006"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <NamedIndividual IRI="#LECT001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <NamedIndividual IRI="#SCHD003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <NamedIndividual IRI="#LECT005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <NamedIndividual IRI="#SCHD005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <NamedIndividual IRI="#LECT005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <NamedIndividual IRI="#SCHD005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <NamedIndividual IRI="#LECT003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <NamedIndividual IRI="#SCHD004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <NamedIndividual IRI="#LECT005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <NamedIndividual IRI="#SCHD010"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <NamedIndividual IRI="#LECT005"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <NamedIndividual IRI="#SCHD003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <NamedIndividual IRI="#LECT003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <NamedIndividual IRI="#SCHD004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <NamedIndividual IRI="#LECT004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <NamedIndividual IRI="#SCHD002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <NamedIndividual IRI="#LECT003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <NamedIndividual IRI="#SCHD002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <NamedIndividual IRI="#LECT004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <NamedIndividual IRI="#SCHD001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <NamedIndividual IRI="#LECT001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <NamedIndividual IRI="#SCHD001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <NamedIndividual IRI="#LECT002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <NamedIndividual IRI="#SCHD007"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <NamedIndividual IRI="#LECT001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <NamedIndividual IRI="#SCHD008"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <NamedIndividual IRI="#LECT002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <NamedIndividual IRI="#SCHD009"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <NamedIndividual IRI="#LECT003"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <NamedIndividual IRI="#SCHD009"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <NamedIndividual IRI="#LECT004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <NamedIndividual IRI="#SCHD009"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <NamedIndividual IRI="#LECT001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <NamedIndividual IRI="#TC103"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <NamedIndividual IRI="#SCHD009"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <NamedIndividual IRI="#LECT002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <NamedIndividual IRI="#TC104"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <NamedIndividual IRI="#SCHD010"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <NamedIndividual IRI="#LECT004"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <NamedIndividual IRI="#TC101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <NamedIndividual IRI="#SCHD006"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <NamedIndividual IRI="#LECT002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <NamedIndividual IRI="#TC102"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <Literal>IF131</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#Alin-A"/>
+        <Literal>Alin-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <Literal>IF132</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#Alin-B"/>
+        <Literal>Alin-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <Literal>IF111</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#DasProg-A"/>
+        <Literal>DasProg-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <Literal>IF112</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#DasProg-B"/>
+        <Literal>DasProg-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <Literal>IF241</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#KomNum-A"/>
+        <Literal>KomNum-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <Literal>IF242</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#KomNum-B"/>
+        <Literal>KomNum-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerMaxCredit"/>
+        <NamedIndividual IRI="#LECT001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerNIDN"/>
+        <NamedIndividual IRI="#LECT001"/>
+        <Literal>LECT001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerName"/>
+        <NamedIndividual IRI="#LECT001"/>
+        <Literal>Mrs-Aurelia</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerMaxCredit"/>
+        <NamedIndividual IRI="#LECT002"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerNIDN"/>
+        <NamedIndividual IRI="#LECT002"/>
+        <Literal>LECT002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerName"/>
+        <NamedIndividual IRI="#LECT002"/>
+        <Literal>Mr-Budi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerMaxCredit"/>
+        <NamedIndividual IRI="#LECT003"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerNIDN"/>
+        <NamedIndividual IRI="#LECT003"/>
+        <Literal>LECT003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerName"/>
+        <NamedIndividual IRI="#LECT003"/>
+        <Literal>Mrs-Chandra</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerMaxCredit"/>
+        <NamedIndividual IRI="#LECT004"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerNIDN"/>
+        <NamedIndividual IRI="#LECT004"/>
+        <Literal>LECT004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerName"/>
+        <NamedIndividual IRI="#LECT004"/>
+        <Literal>Mr-Damion</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerMaxCredit"/>
+        <NamedIndividual IRI="#LECT005"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerNIDN"/>
+        <NamedIndividual IRI="#LECT005"/>
+        <Literal>LECT005</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#lecturerName"/>
+        <NamedIndividual IRI="#LECT005"/>
+        <Literal>Ms-Eugene</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <Literal>IF231</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#Orkom-A"/>
+        <Literal>OrKom-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <Literal>IF232</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#Orkom-B"/>
+        <Literal>Orkom-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <Literal>IF251</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#PTEIC-A"/>
+        <Literal>PTEIC-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <Literal>IF252</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#PTEIC-B"/>
+        <Literal>PTEIC-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <Literal>IF141</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SBD-A"/>
+        <Literal>SBD-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <Literal>IF142</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SBD-B"/>
+        <Literal>SBD-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD001"/>
+        <Literal>Monday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD001"/>
+        <Literal>9:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD001"/>
+        <Literal>SCHD001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD001"/>
+        <Literal>7:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD002"/>
+        <Literal>Monday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD002"/>
+        <Literal>12:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD002"/>
+        <Literal>SCHD002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD002"/>
+        <Literal>10:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD003"/>
+        <Literal>Tuesday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD003"/>
+        <Literal>9:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD003"/>
+        <Literal>SCHD003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD003"/>
+        <Literal>7:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD004"/>
+        <Literal>Tuesday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD004"/>
+        <Literal>9:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD004"/>
+        <Literal>SCHD004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD004"/>
+        <Literal>7:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD005"/>
+        <Literal>Wednesday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD005"/>
+        <Literal>9:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD005"/>
+        <Literal>SCHD005</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD005"/>
+        <Literal>7:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD006"/>
+        <Literal>Wednesday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD006"/>
+        <Literal>12:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD006"/>
+        <Literal>SCHD006</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD006"/>
+        <Literal>10:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD007"/>
+        <Literal>Thursday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD007"/>
+        <Literal>9:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD007"/>
+        <Literal>SCHD007</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD007"/>
+        <Literal>7:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD008"/>
+        <Literal>Thursday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD008"/>
+        <Literal>12:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD008"/>
+        <Literal>SCHD008</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD008"/>
+        <Literal>10:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD009"/>
+        <Literal>Friday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD009"/>
+        <Literal>9:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD009"/>
+        <Literal>SCHD009</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD009"/>
+        <Literal>7:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleDay"/>
+        <NamedIndividual IRI="#SCHD010"/>
+        <Literal>Friday</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <NamedIndividual IRI="#SCHD010"/>
+        <Literal>12:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleID"/>
+        <NamedIndividual IRI="#SCHD010"/>
+        <Literal>SCHD010</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <NamedIndividual IRI="#SCHD010"/>
+        <Literal>10:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD001"/>
+        <Literal>STUD001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD001"/>
+        <Literal>Fajar</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD002"/>
+        <Literal>STUD002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD002"/>
+        <Literal>Geri</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD003"/>
+        <Literal>Indra</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD003"/>
+        <Literal>STUD003</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD004"/>
+        <Literal>STUD004</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD004"/>
+        <Literal>Joshua</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD005"/>
+        <Literal>STUD005</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD005"/>
+        <Literal>Kartika</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD006"/>
+        <Literal>STUD006</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD006"/>
+        <Literal>Layla</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD007"/>
+        <Literal>STUD007</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD007"/>
+        <Literal>Mimi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD008"/>
+        <Literal>STUD008</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD008"/>
+        <Literal>Nuril</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD009"/>
+        <Literal>STUD009</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD009"/>
+        <Literal>Oswald</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentNRP"/>
+        <NamedIndividual IRI="#STUD010"/>
+        <Literal>STUD010</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#studentName"/>
+        <NamedIndividual IRI="#STUD010"/>
+        <Literal>Patrick</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <Literal>IF121</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SisDig-A"/>
+        <Literal>SisDig-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <Literal>IF122</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SisDig-B"/>
+        <Literal>SisDig-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <Literal>IF123</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SisDig-C"/>
+        <Literal>SisDig-C</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <Literal>IF221</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SisOp-A"/>
+        <Literal>SisOp-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <Literal>IF222</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SisOp-B"/>
+        <Literal>SisOp-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <Literal>IF223</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#SisOp-C"/>
+        <Literal>SisOp-C</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <Literal>IF211</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#StrukDat-A"/>
+        <Literal>StrukDat-A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCapacity"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classCredit"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#classID"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <Literal>IF212</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#className"/>
+        <NamedIndividual IRI="#StrukDat-B"/>
+        <Literal>StrukDat-B</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomCapacity"/>
+        <NamedIndividual IRI="#TC101"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomID"/>
+        <NamedIndividual IRI="#TC101"/>
+        <Literal>TC101</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomCapacity"/>
+        <NamedIndividual IRI="#TC102"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomID"/>
+        <NamedIndividual IRI="#TC102"/>
+        <Literal>TC102</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomCapacity"/>
+        <NamedIndividual IRI="#TC103"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomID"/>
+        <NamedIndividual IRI="#TC103"/>
+        <Literal>TC103</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomCapacity"/>
+        <NamedIndividual IRI="#TC104"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomID"/>
+        <NamedIndividual IRI="#TC104"/>
+        <Literal>TC104</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_ongoing_class"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#is_occupied_by"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#is_studied_by"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#requires"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#studies"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#teaches"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_ongoing_class"/>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_occupied_by"/>
+        <ObjectProperty IRI="#takes_place_in"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_studied_by"/>
+        <ObjectProperty IRI="#studies"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <ObjectProperty IRI="#teaches"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#is_taught_by"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#takes_place_in"/>
+    </FunctionalObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_ongoing_class"/>
+        <Class IRI="#schedule"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#is_occupied_by"/>
+        <Class IRI="#room"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#is_studied_by"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requires"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#studies"/>
+        <Class IRI="#student"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#teaches"/>
+        <Class IRI="#lecturer"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_ongoing_class"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#is_occupied_by"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#is_scheduled_to"/>
+        <Class IRI="#schedule"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#is_studied_by"/>
+        <Class IRI="#student"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#is_taught_by"/>
+        <Class IRI="#lecturer"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requires"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#studies"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#takes_place_in"/>
+        <Class IRI="#room"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#teaches"/>
+        <Class IRI="#class"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#classCapacity"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#classCredit"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#classID"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#className"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#lecturerNIDN"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#lecturerName"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#roomCapacity"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#roomID"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#scheduleDay"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#scheduleEndTime"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#scheduleID"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#scheduleStartTime"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#studentNRP"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#studentName"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
